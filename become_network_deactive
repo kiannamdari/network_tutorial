@@ -1,0 +1,45 @@
+You are given this network:
+Internet
+|
+Public IP: 81.12.20.7
+|
++----------------+
+| NAT Router |
+| LAN:192.168.10.1
++----------------+
+|
++-------------+
+| Switch |
++-------------+
+| | |
+PC-A PC-B Server
+192.168.10.15 ? 192.168.10.100
+Known information
+● Netmask = 255.255.255.0
+● PC-A works perfectly.
+● PC-B cannot access the Internet.
+● Server runs SSH on port 22.
+Tasks
+1. Suggest five different reasons why PC-B cannot access the Internet.
+2. For each reason:
+○ explain how you would test it.
+○ explain how you would fix it.
+3. Which of the problems could be caused by:
+○ wrong IP - disconnect from router 
+○ wrong gateway - cant connect to internet
+○ wrong netmask - disconnect from router
+○ disconnected cable - cant connect to switch
+
+task_one
+- PC-B has bad gateway
+- PC-B network card is down
+- cable of PC-B into switch has wrong
+- IP of PC-B has wrong
+- netmask of PC-B has wrong
+
+task_two
+- in this practice router is gatwey and check router 
+- with "ip a" command check wireless card
+- Replacement cable of PC-A with PC-B
+- with "ip a" command check PC-B IP 
+- with "ip a" command check PC-B netmask
