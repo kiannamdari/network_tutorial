@@ -1,0 +1,33 @@
+internet
+internet IP 23.56.128.1
+|
+|
+router
+LAN 192.168.10.1
+|
+|
+switch
+|      |       |        |
+PCs printers server_1 server_2
+
+divices
+- PC = 20
+- printer = 5
+- server = 2
+
+known information
+- servers run SSH on port 22
+- IP range =  192.168.10.1-254
+- netmask = 24
+- DHCP range = 192.168.10.1-254
+- gateway = router
+- static IP of server_1 = 192.168.10.2
+- static IP of server_2 = 192.168.10.3
+
+- static IP of printer_1 = 192.168.10.4
+- static IP of printer_2 = 192.168.10.5
+- static IP of printer-3 = 192.168.10.6
+- static IP of printer_4 = 192.168.10.7
+- static IP of printer_5 = 192.168.10.8
+
+
