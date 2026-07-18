@@ -1,0 +1,9 @@
+You have
+FTP Server
+192.168.20.50
+Students must
+
+● explain how to connect - ftp <ftp server IP>
+● determine which port FTP normally uses - port 22
+● explain whether FTP encrypts passwords - no
+● explain why SSH is preferred - because SSH is securet than FTP
