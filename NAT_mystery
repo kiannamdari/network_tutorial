@@ -1,0 +1,25 @@
+Public IP
+80.20.30.40
+
+Inside
+
+Laptop
+192.168.0.10
+
+Phone
+192.168.0.11
+
+TV
+192.168.0.12
+
+All three browse Google simultaneously.
+
+Questions
+● Does Google see three IP addresses or one?
+● Explain how the router knows which reply belongs to which device.
+● What would happen if NAT did not exist
+
+answer
+1 - see one IP adress
+2 - The router uses each device's IP address to figure out which answer is for which device
+3 - We need to get two more IP addresses from the internet
