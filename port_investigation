@@ -1,0 +1,20 @@
+An administrator says
+"My web server is running."
+
+The server has
+IP = 192.168.1.50
+
+Running services
+22 - SSH
+80 - HTTP
+443 - HTTPS
+21 - FTP
+3306 - mySQL
+
+Questions
+Match each port with its service.
+
+Then answer
+● Which port would a browser use? 80, 443
+● Which port would MySQL use? 3306
+● Which one should not be exposed to the Internet? mySQL
