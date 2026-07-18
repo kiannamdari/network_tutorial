@@ -1,0 +1,14 @@
+The DHCP server suddenly stops.
+There are 30 computers.
+Some still have Internet.
+Some do not.
+
+Questions
+● Why?
+● Which computers will fail first?
+● How could an administrator temporarily fix the issue?
+
+answer
+- because some computer have static IP and and dont need to DHCP but any computers haven't static IP
+- computers that want to connect to router 
+- write for all computers a static IP `
