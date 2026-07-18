@@ -1,0 +1,15 @@
+Device        IP        Netmask        Gateway
+PC1      192.168.1.10  255.255.255.0  192.168.1.1
+PC2      192.168.2.20  255.255.255.0  192.168.1.1
+Printer  192.168.1.30  255.255.255.0  192.168.1.1
+Server   192.168.1.300 255.255.255.0  192.168.1.1
+
+Questions
+● Which devices can communicate? - PC1 and printer
+● Which configuration is impossible? - server
+● Which configuration is wrong? - PC2
+● Correct everything
+
+PC2 IP = 192.168.1.20
+server IP  = 192.168.1.40
+
