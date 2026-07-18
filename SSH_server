@@ -1,0 +1,20 @@
+A linux server
+192.168.5.100
+runs SSH.
+server name = base_server
+
+Tasks
+Students should write the command
+ssh username@192.168.5.100
+
+Then questions
+● What port is used?
+● How can SSH run on another port?
+● Would FTP use the same port?
+● What changes SSH is moved to port 2222
+
+Answers
+- on port 22
+- ssh -p <port in question> base_server@192.168.5.100
+- no. FTP use port 21
+- this a way for impove scurity but this way not true and you can use better ways
