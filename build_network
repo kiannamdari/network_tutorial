@@ -1,0 +1,49 @@
+Give students these devices
+● Router
+● Switch
+● Four PCs
+● One server
+● One printer
+
+Requirements
+● Everyone should have Internet.
+● Printer should have a fixed IP.
+● Server should have SSH.
+● PCs should obtain IPs automatically.
+
+Students must
+● draw topology
+● assign IPs
+● configure DHCP range
+● choose gateway
+● explain packet flow from PC to Internet
+
+      internet
+         |
+Public IP = 21.1.59.137
+         |
++_________________+
+|      router     |
+|       NAT       |`
+| LAN 192.168.1.1 |
++_________________+
+         |
+         |
+      switch
+         |
+         |
+|--------|---------|
+PCs   printer   server
+
+server static IP = 192.168.1.2
+printer static IP = 192.168.1.3
+PC_1 IP = 192.168.1.34
+PC_2 IP = 192.168.1.254
+PC_3 IP = 192.168.1.123
+PC_4 IP = 192.168.1.56
+
+server runs SSH on port 22
+DHCP range = 192.168.1.10-254
+gateway = 192.168.1.1
+
+PC send packet for router and router send that packet to internet and internet return response to router and router return response to PC 
