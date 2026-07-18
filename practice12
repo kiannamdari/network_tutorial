@@ -1,0 +1,30 @@
+The company network is
+  
+   Internet
+       |
+   Public IP
+   18.22.10.5
+       |
+    Router
+  LAN 10.10.0.1
+       |
+     Switch
+ |   |     |      |
+PC1 PC2 Server Printer
+
+Problems reported
+
+● PC1 has Internet.
+● PC2 cannot ping anyone.
+● Printer works only sometimes.
+● SSH to server works only from PC1.
+● FTP from outside the company does not work.
+● New laptops never receive IP addresses.
+
+Students must identify:
+● Which problem is caused by DHCP? other laptop never recrive IP address
+● Which problem is caused by NAT? FTP from outside the company does not work
+● Which problem is caused by gateway? PC2 CANNOT ping enyone
+● Which problem is caused by IP configuration? printer work only sometimes
+● Which problem is caused by ports? SSH to server works only from PC1
+● What would they troubleshoot first, second, third, and why? first server, second gateway, third FTP because this problems is important
